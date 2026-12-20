@@ -1161,7 +1161,7 @@ if (
         if (lowerText[i] === 'g' && lowerText[i + 1] === 'i') {
      
       if (ipa[ipaIndex] === 'ˈ' && ipa[ipaIndex + 1] === 'd' && ipa[ipaIndex + 2] === 'ʒ') {
-        const nextIpa = ipa.slice(ipaIndex + 3, ipaIndex + 4);
+        const nextIpa = ipa.slice(ipaIndex + 3, ipaIndex + 5);
 
         if (!/i|ˈi|j|ˈj/.test(nextIpa)) {
         
