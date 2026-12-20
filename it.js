@@ -955,7 +955,7 @@ if (
         if (lowerText[i] === 'g' && lowerText[i + 1] === 'g' && lowerText[i + 2] === 'i') {
       
       if (ipa[ipaIndex] === 'ˈ' && ipa[ipaIndex + 1] === 'd' && ipa[ipaIndex + 2] === 'ʒ' && ipa[ipaIndex + 3] === 'ː') {
-        const nextIpa = ipa.slice(ipaIndex + 4, ipaIndex + 6); 
+        const nextIpa = ipa.slice(ipaIndex + 4, ipaIndex + 5); 
 
         if (!/i|ˈi|j|ˈj/.test(nextIpa)) { 
        
@@ -971,7 +971,7 @@ if (
            if (lowerText[i] === 'g' && lowerText[i + 1] === 'g' && lowerText[i + 2] === 'i') {
       
       if (ipa[ipaIndex] === 'd' && ipa[ipaIndex + 1] === 'ʒ' && ipa[ipaIndex + 2] === 'ː') {
-        const nextIpa = ipa.slice(ipaIndex + 3, ipaIndex + 5); 
+        const nextIpa = ipa.slice(ipaIndex + 3, ipaIndex + 4); 
 
         if (!/i|ˈi|j|ˈj/.test(nextIpa)) { 
        
