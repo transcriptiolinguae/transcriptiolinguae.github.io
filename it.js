@@ -955,7 +955,7 @@ if (
         if (lowerText[i] === 'g' && lowerText[i + 1] === 'g' && lowerText[i + 2] === 'i') {
       
       if (ipa[ipaIndex] === 'ˈ' && ipa[ipaIndex + 1] === 'd' && ipa[ipaIndex + 2] === 'ʒ' && ipa[ipaIndex + 3] === 'ː') {
-        const nextIpa = ipa.slice(ipaIndex + 4, ipaIndex + 5); 
+        const nextIpa = ipa.slice(ipaIndex + 4, ipaIndex + 6); 
 
         if (!/i|ˈi|j|ˈj/.test(nextIpa)) { 
        
@@ -1163,8 +1163,15 @@ if (
       if (ipa[ipaIndex] === 'ˈ' && ipa[ipaIndex + 1] === 'd' && ipa[ipaIndex + 2] === 'ʒ') {
         const nextIpa = ipa.slice(ipaIndex + 3, ipaIndex + 4);
 
-        if (!/i|ˈi|j|ˈj/.test(nextIpa)) {
+       /* if (!/i|ˈi|j|ˈj/.test(nextIpa)) { */
         
+       if (
+  nextIpa !== 'ˈi' &&
+  nextIpa !== 'ˈj' &&
+  nextIpa[0] !== 'i' &&
+  nextIpa[0] !== 'j'
+) { 
+         
           result.push(`${text[i]}${text[i + 1]}(ˈdʒ)`);
           i += 2; 
           ipaIndex += 3;
