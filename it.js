@@ -1,6 +1,6 @@
 export function validateOrReturnOriginal(originalWord, mappedString) {
 
-  const allowedMappings = {  //  Creates a constant object. Think of it as a dictionary of legal pronunciations. The keys are letter sequences. The values are all IPA symbols those letters are allowed to represent. Example: a: ['a', 'ˈa', 'ˌa'], means The grapheme a may only correspond to a ˈa ˌa If it ever maps to i u ʃ ŋ the validator rejects the word. Example ci: ['tʃ', 'ˈtʃ'], means ci → tʃ is allowed. But ci → k would be rejected.
+  const allowedMappings = {  //  Creaif (!/i|ˈi|j|ˈj/.test(nextIpa)) {tes a constant object. Think of it as a dictionary of legal pronunciations. The keys are letter sequences. The values are all IPA symbols those letters are allowed to represent. Example: a: ['a', 'ˈa', 'ˌa'], means The grapheme a may only correspond to a ˈa ˌa If it ever maps to i u ʃ ŋ the validator rejects the word. Example ci: ['tʃ', 'ˈtʃ'], means ci → tʃ is allowed. But ci → k would be rejected.
     ha: ['a', 'ˈa', 'ˌa', 'ˈaː', 'ˌaː', 'aː'],
     a: ['a', 'ˈa', 'ˌa', 'ˈaː', 'ˌaː', 'aː'],
     à: ['a', 'ˈa', 'ˌa', 'ˈaː', 'ˌaː', 'aː'],
@@ -1161,7 +1161,7 @@ if (
         if (lowerText[i] === 'g' && lowerText[i + 1] === 'i') {
      
       if (ipa[ipaIndex] === 'ˈ' && ipa[ipaIndex + 1] === 'd' && ipa[ipaIndex + 2] === 'ʒ') {
-        const nextIpa = ipa.slice(ipaIndex + 3, ipaIndex + 4);
+        const nextIpa = ipa.slice(ipaIndex + 3, ipaIndex + 5);
 
        /* if (!/i|ˈi|j|ˈj/.test(nextIpa)) { */
         
