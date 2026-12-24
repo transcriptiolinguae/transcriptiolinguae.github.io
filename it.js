@@ -45,7 +45,7 @@ export function validateOrReturnOriginal(originalWord, mappedString) {
     ó: ['o', 'ˈo', 'ˌo', 'ˈoː', 'ˌoː', 'oː', 'ɔ', 'ˈɔ', 'ˌɔ', 'ˈɔː', 'ˌɔː', 'ɔː'],
     pp: ['ˈpː', 'ˌpː', 'pː'],
     p: ['p', 'ˈp', 'ˌp', 'ˈpː', 'ˌpː', 'pː'],
-    qq: ['k', 'ˈk', 'ˌk', 'ˈkː', 'ˌkː', 'kː'],
+    qq: ['ˈkː', 'ˌkː', 'kː'],
     q: ['k', 'ˈk', 'ˌk', 'ˈkː', 'ˌkː', 'kː'],
     rr: ['ˈrː', 'ˌrː', 'rː'],
     r: ['r', 'ˈr', 'ˌr', 'ˈrː', 'ˌrː', 'rː'],
