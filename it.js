@@ -24,7 +24,7 @@ export function validateOrReturnOriginal(originalWord, mappedString) {
     gli: ['ʎ', 'ˈʎ', 'ˌʎ', 'ˈʎː', 'ˌʎː', 'ʎː'],
     ggi: ['ˈdʒː', 'ˌdʒː', 'dʒː'],
     ggh: ['ˈgː', 'ˌgː', 'gː'],
-    gg: ['ˈdʒː', 'ˌdʒː', 'dʒː', 'ˈgː', 'ˌgː', 'gː'],
+    gg: ['ˈgː', 'ˌgː', 'gː', 'ˈdʒː', 'ˌdʒː', 'dʒː'],
     gh: ['g', 'ˈg', 'ˌg', 'ˈgː', 'ˌgː', 'gː'],
     gi: ['dʒ', 'ˈdʒ', 'ˌdʒ', 'ˈdʒː', 'ˌdʒː', 'dʒː'],
     gn: ['ɲ', 'ˈɲ', 'ˌɲ', 'ˈɲː', 'ˌɲː', 'ɲː'],
